@@ -6,9 +6,11 @@
 - There is a dummy user that can be used to demo features.
 ## 3. Users can create and join servers
 - Users can create and join multiple servers, but servers can only have one owner.
+- Users have full CRUD power for their own servers.
+- Servers will display users in a list bar. 
 ## 4. Servers can host multiple channels
-- Members can start and edit channels.
-- The owner of the server may set permissions for other members.
+- Members may start and edit channels.
+- Only the owner can delete channels
 - Servers will store information about permissions and which members are granted access to those.
 ## 5. Users can message each other
 - Users can chat in channels or direct message via an inbox
