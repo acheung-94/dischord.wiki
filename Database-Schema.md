@@ -51,3 +51,37 @@
 - foreign key `user_id` references `users`
 - `belongs_to :channel`
 - `belongs_to :user`
+
+## `friend_requests`
+| **column name**     | **data type** | **details**                   |
+|-----------------|-----------|---------------------------|
+| `id`              | integer   | not null, primary key     |
+| `sender_id`           | integer    | not null, indexed, unique, foreign key |
+| `receiver_id`           | integer    | not null, indexed, unique, foreign key |
+| `status`           | text    | not null |
+- joins table for friend requests
+- `status` validates inclusion in `['pending', 'accepted', 'rejected']`
+- `sender_id` and `receiver_id` reference `users`
+
+-- Bonus Section --
+## `user_roles`
+| **column name**     | **data type** | **details**                   |
+|-----------------|-----------|---------------------------|
+| `id`              | integer   | not null, primary key     |
+| `server_id`           | integer    | not null, indexed, unique, foreign key |
+| `member_id`           | integer    | not null, indexed, unique, foreign key |
+| `role_id`           |  integer    | not null, indexed, unique, foreign key |
+- joins table for server roles
+- `server_id` references `servers`
+- `member_id` references `users`
+- `role_id` references `roles`
+## `roles`
+| **column name**     | **data type** | **details**                   |
+|-----------------|-----------|---------------------------|
+| `id`              | integer   | not null, primary key     |
+| `add_channel`           | boolean    | not null|
+| `delete_messages`           |  boolean    | not null|
+| `remove_user`           | boolean    | not null |
+| `invite_user`           |  boolean    | not null|
+| `edit_server`           |  boolean    | not null|
+- a static table containing a set of roles
