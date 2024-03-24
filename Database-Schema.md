@@ -57,13 +57,26 @@
 |-----------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
 | `sender_id`           | integer    | not null, indexed, unique, foreign key |
-| `receiver_id`           | integer    | not null, indexed, unique, foreign key |
+| `recipient_id`           | integer    | not null, indexed, unique, foreign key |
 | `status`           | text    | not null |
 - joins table for friend requests
 - `status` validates inclusion in `['pending', 'accepted', 'rejected']`
-- `sender_id` and `receiver_id` reference `users`
+- `sender_id` and `recipient_id` reference `users`
 
--- Bonus Section --
+## `server_invites`
+| **column name**     | **data type** | **details**                   |
+|-----------------|-----------|---------------------------|
+| `id`              | integer   | not null, primary key     |
+| `server_id`           | integer    | not null, indexed, unique, foreign key |
+| `recipient_id`           | integer    | not null, indexed, unique, foreign key |
+| `status`           | text    | not null |
+- joins table for server invitations
+- `status` validates inclusion in `['pending', 'accepted', 'rejected']`
+- `recipient_id` references `users`
+- `server_id` references `servers`
+
+
+## -- Bonus Section --
 ## `user_roles`
 | **column name**     | **data type** | **details**                   |
 |-----------------|-----------|---------------------------|
@@ -75,6 +88,7 @@
 - `server_id` references `servers`
 - `member_id` references `users`
 - `role_id` references `roles`
+
 ## `roles`
 | **column name**     | **data type** | **details**                   |
 |-----------------|-----------|---------------------------|
