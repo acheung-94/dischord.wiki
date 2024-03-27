@@ -33,7 +33,12 @@
 | `id`              | integer   | not null, primary key     |
 | `name`       | string    | not null, indexed, unique |
 | `server_id`           | integer    | not null, indexed, unique, foreign key |
+| `type` | integer | not null |
 - foreign key `server_id` references `servers`
+- `type` is an integer 0, 1, or 2.
+  - 0 : DM
+  - 1 : SERVER_TEXT
+  - 2 : GROUP_DM
 - index on `name`
 - `has_many :messages`
 - `has_one :owner through :owner` ?
