@@ -19,12 +19,14 @@
             1: {
                 id: 1,
                 channelName: 'general',
-                serverId: 1
+                serverId: 1,
+                type: 1
             }
             2: {
                 id: 2,
                 channelName: 'memes only'
-                serverId: 2
+                serverId: 2,
+                type: 1
             }
         },
         users: {
