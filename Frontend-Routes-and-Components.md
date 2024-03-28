@@ -1,5 +1,5 @@
 ## Frontend Routes & Components
-
+- `/` - splash
 - `/current_user` - root
   - `FriendsIndex` - Displays all friends
   - `ChannelList` - Displays a list of Direct Messages (channels with a type of DM or GROUP_DM)
