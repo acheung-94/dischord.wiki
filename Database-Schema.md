@@ -26,6 +26,7 @@
 - `has_many :messages through :channels`
 - `has_many :members`
 - `belongs_to :owner`
+- may have a `type` column to indicate if it is an inbox for one user, containing all DM channels, or a group server
 
 ## `channels`
 | **column name**     | **data type** | **details**          |
