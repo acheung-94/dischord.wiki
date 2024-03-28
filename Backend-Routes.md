@@ -4,7 +4,7 @@
 ## API routes
 
 ### `users`
-- `GET /api/users` - retrieves all users in the database & their associated `serverIds`. 
+- `GET /api/users` - utilized for user search 
 - `POST /api/users` - creates a new user
 - `GET /api/users/:userId` - retrieves a single user
 
@@ -12,13 +12,13 @@
 - `POST /api/servers` - creates a new server
 - `PATCH /api/servers/:serverId` - edits server info
 - `DELETE /api/servers/:serverId` - deletes server
-- `GET /api/servers/:serverId` - retrieves a server and its channels
+- `GET /api/servers/:serverId` - retrieves a server and its channelIds
 
 ### `channels`
 - `POST /api/channels` - creates a new channel
 - `DELETE /api/channels/:channelId` - deletes a channel
 - `PATCH /api/channels/:channelId` - edits a channel's info
-- `GET /api/channels/:channelId` - retrieves a channel & its messages
+- `GET /api/channels/:channelId` - retrieves a channel & its messageIds
 
 ### `messages`
 - `POST /api/messages` - creates a new message
