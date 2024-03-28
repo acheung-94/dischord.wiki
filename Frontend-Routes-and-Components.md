@@ -1,16 +1,22 @@
 ## Frontend Routes & Components
 - `/` - splash
-- `/current_user` - root
+
+- `/register` - New user form
+  - `NewUserForm`
+
+- `/login` - Log in form
+  ` `LoginForm`
+
+- `/channels/@me` - homepage
   - `FriendsIndex` - Displays all friends
-  - `ChannelList` - Displays a list of Direct Messages (channels with a type of DM or GROUP_DM)
+  - `ChannelList` - Displays a list of channels that have `:userId` as owner.
 
-- `/current_user/channels/:channelId`
-  - `ChannelItem` - Show page for a DM channel, displays messages 
+- `/channels/@me/:channelId`
+  - `ChannelItem` - Show component for a DM channel, displays messages
+  -  `UserShow` - Show component for a user profile. 
 
-- `/servers/:serverId`
-  - `ChannelList` - Displays all channels in a server
-  - `MemberList` - Displays all members of a server, online & offline.
-  - `MemberModal` - Displays a selection of user's info in context of relationship to server. 
-
-- `/:serverId/channels/:channelId`
+- `/channels/:serverId/:channelId`
+  - `ChannelList` - Displays a list of channel names in that server.
+  - `MemberList` - Displays all member names, online & offline.
+  - `MemberPreview` - Displays a selection of user's info in context of relationship to server. 
   - `ChannelItem` - Show page for a channel, displays messages
