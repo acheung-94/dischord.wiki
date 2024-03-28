@@ -1,3 +1,6 @@
+## HTML routes
+- `GET /` - `StaticPagesController#index`
+
 ## API routes
 
 ### `users`
