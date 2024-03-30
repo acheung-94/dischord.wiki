@@ -5,7 +5,7 @@
   - `Form`
 
 - `/login` - Log in form
-  ` `Form`
+  - `Form`
 
 - `/channels/@me` - homepage
   - `FriendsIndex` - Displays all friends
