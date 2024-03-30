@@ -2,10 +2,10 @@
 - `/` - splash
 
 - `/register` - New user form
-  - `NewUserForm`
+  - `Form`
 
 - `/login` - Log in form
-  ` `LoginForm`
+  ` `Form`
 
 - `/channels/@me` - homepage
   - `FriendsIndex` - Displays all friends
