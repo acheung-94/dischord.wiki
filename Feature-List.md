@@ -34,4 +34,4 @@
 ## Add user customization features!
 - Banners, user icons, and custom status messages. 
 ## Add rich text & emojis to messaging
-- "Fun will now commence."
+- ![fun](https://tenor.com/view/fun-will-now-commence-seven-of-nine-jeri-ryan-star-trek-voyager-gif-23357754)
