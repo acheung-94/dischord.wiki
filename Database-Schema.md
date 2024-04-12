@@ -74,8 +74,8 @@
 | **column name**     | **data type** | **details**                   |
 |-----------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
-| `server_id`           | integer    | not null, indexed, unique, foreign key |
-| `recipient_id`           | integer    | not null, indexed, unique, foreign key |
+| `server_id`           | integer    | not null, indexed, foreign key |
+| `recipient_id`           | integer    | not null, indexed, foreign key |
 | `status`           | text    | not null |
 - joins table for server invitations
 - `status` validates inclusion in `['pending', 'accepted', 'rejected']`
